@@ -1,9 +1,10 @@
-# Iron · 1.3.0
+# Iron · 1.4.0
 
-**플러그인 한 개로 게임 개발, 모델 선택, 한국어 문체 교정, Obsidian 기록 관리 스킬 네 개를 설치합니다.** 사용하는 앱에 해당하는 방법 하나만 선택하세요. 저장소와 마켓플레이스 이름은 `iron-plugin`, 설치할 플러그인 이름은 `iron`입니다.
+**플러그인 한 개로 작업 지시 코칭, 게임 개발, 모델 선택, 한국어 문체 교정, Obsidian 기록 관리 스킬 다섯 개를 설치합니다.** 사용하는 앱에 해당하는 방법 하나만 선택하세요. 저장소와 마켓플레이스 이름은 `iron-plugin`, 설치할 플러그인 이름은 `iron`입니다.
 
 | 스킬 | 활용 예시 |
 | --- | --- |
+| [boris-mode](skills/boris-mode/SKILL.md) | 대충 던진 요청을 보리스 체르니식 명령으로 고치고, 부족한 곳을 캐물은 뒤 실행합니다. |
 | [obsidian-map](skills/obsidian-map/SKILL.md) | 프로젝트 지도와 인계를 만들고 로컬 MCP로 노트와 링크를 점검합니다. |
 | [game-studio](skills/game-studio/README.md) | Godot 설원 레이싱 예제를 실행하고 난이도를 조절합니다. |
 | [model-routing](skills/model-routing/README.md) | 현재 사용할 수 있는 모델 중 조사, 구현, 검증에 적합한 모델을 고릅니다. |
@@ -34,7 +35,7 @@ Claude Code 대화창에서는 아래 두 줄을 차례로 실행해도 됩니�
 /plugin install iron@iron-plugin
 ```
 
-설치 후 `/reload-plugins`를 실행하고 `/iron:korean-unslop`, `/iron:model-routing`, `/iron:game-studio`를 확인하세요.
+설치 후 `/reload-plugins`를 실행하고 `/iron:boris-mode`, `/iron:korean-unslop`, `/iron:model-routing`, `/iron:game-studio`를 확인하세요.
 
 ## Claude Desktop
 
@@ -51,6 +52,10 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 ```
 
 `agy plugin list`에서 설치 상태를 확인한 뒤 새 대화를 여세요.
+
+## 1.4.0 변경 사항
+
+- Claude Code를 만든 보리스 체르니의 공개 자료를 바탕으로 [boris-mode](skills/boris-mode/SKILL.md)를 추가했습니다. 요청을 “보리스라면 이렇게 말했을 거예요”로 고쳐 이유와 함께 보여 주고, 빠진 목표와 확인 방법을 물어 채운 뒤 실행합니다. `/iron:boris-mode grill`은 실행 전에 끝까지 캐묻습니다. 처음에는 `/iron:boris-mode init`으로 프로젝트에 `verify` 스킬과 위험한 명령의 차단 규칙을 갖추는 [기초 세팅](skills/boris-mode/references/init.md)을 진행하세요. 본인이나 Anthropic이 만든 스킬은 아니며 [출처와 해석](skills/boris-mode/references/sources.md)을 구분해 적었습니다.
 
 ## 1.3.0 변경 사항
 
@@ -75,6 +80,10 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 
 ## 첫 사용
 
+> boris-mode init으로 이 프로젝트의 기초 세팅을 진행해 줘.
+
+> boris-mode로 “앱이 좀 느린 것 같은데 빠르게 해 줘”를 보리스라면 어떻게 말했을지 고쳐 주고, 내가 놓친 걸 물어봐 줘.
+
 > korean-unslop을 사용해 “금번 회의를 통해 프로젝트 추진 방향에 대한 논의를 진행했습니다”를 짧은 팀 공지로 다듬어 줘.
 
 > model-routing으로 이번 작업을 조사, 구현, 검증으로 나누고 이 환경에서 선택 가능한 모델을 추천해 줘.
@@ -92,7 +101,7 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 |Claude Desktop|Customize → Plugins에서 Iron 확인|
 |Antigravity|터미널에서 `agy plugin list` 실행|
 
-기존 버전을 사용 중이면 앱의 마켓플레이스와 플러그인을 업데이트한 뒤 새 대화를 시작하세요. 플러그인 버전은 1.3.0입니다.
+기존 버전을 사용 중이면 앱의 마켓플레이스와 플러그인을 업데이트한 뒤 새 대화를 시작하세요. 플러그인 버전은 1.4.0입니다.
 
 ## 개별 설치 및 출처
 

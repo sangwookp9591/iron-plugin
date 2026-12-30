@@ -1,0 +1,4 @@
+interface:
+  display_name: "Boris Mode"
+  short_description: "내 요청을 보리스식 명령으로 고치고 부족한 곳을 캐물은 뒤 실행합니다"
+  default_prompt: "$boris-mode 내 요청을 보리스라면 어떻게 말했을지 고쳐 주고, 부족한 부분을 물어봐 줘."
