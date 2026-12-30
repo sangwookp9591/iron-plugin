@@ -1,0 +1,17 @@
+{
+  "name": "iron-plugin",
+  "owner": {
+    "name": "sangwookp9591"
+  },
+  "plugins": [
+    {
+      "name": "iron",
+      "source": "./",
+      "description": "Godot 게임 제작, 모델 선택, 한국어 문체 교정을 한 번에 설치합니다.",
+      "version": "1.0.0"
+    }
+  ],
+  "metadata": {
+    "description": "Iron의 게임 개발, 모델 선택, 한국어 교정 스킬 모음"
+  }
+}

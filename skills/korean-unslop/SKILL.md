@@ -42,24 +42,7 @@ description: 한국어 글에서 AI 문체의 '불쾌한 골짜기'를 걷어내
 
 ## 진행 표시 (Claude Code)
 
-`mcp__aing__progress` 도구가 보이면 이 플러그인의 mod가 켜져 있는 것이다. 사람이 지금 어느 단계인지, 몇 건이 검출됐는지, 어느 조사관이 무엇을 맡아 몇 건을 찾았는지 패널과 상태줄로 볼 수 있게 단계를 시작할 때마다 부른다. 도구가 없으면 건너뛴다.
-
-| 언제 | 부르는 값 |
-|---|---|
-| 1단계 시작 | `step: 1`, `title`(글 이름), 정해지면 `audience` |
-| 2단계 스크립트 뒤 | `step: 2`, `chars`, `counts`(스크립트 JSON의 `layer_counts`: A, B, C, D) |
-| 3단계 규모 결정 뒤 | `step: 3`, `tier`(소, 중, 대, 특대), `note`(예: "조사관 2명 + 검증관") |
-| 4단계 조사관 보내기 전 | `step: 4`, `note` |
-| 5단계 | `step: 5`, `merged`(반영하기로 한 발견 수) |
-| 6, 7단계 | `step: 6`, `step: 7` |
-| 결과를 낸 뒤 | `step: 8` |
-
-조사관과 검증관의 Agent `description`은 이 형식으로 짓는다. mod가 이 이름으로 담당 층위와 범위를 읽고, 보고의 발견 목록 행을 세어 발견 건수를 표시한다.
-- 조사관: `unslop 조사관 <층위> <범위>` (예: `unslop 조사관 화행 전체`, `unslop 조사관 문장 1-120줄`, `unslop 조사관 화행+구조 전체`)
-- 검증관: `unslop 검증관`
-- 흐름 지도 에이전트: `unslop 흐름 지도`
-
-소 규모를 혼자 처리할 때도 단계는 부른다. 조사관 줄만 비어 보일 뿐이다.
+Claude Code에서 `mcp__aing__progress`가 제공되면 [진행 표시 절차](references/progress.md)를 따른다. 도구가 없으면 생략한다.
 
 ## 고쳐 쓰기 절차
 
@@ -87,17 +70,7 @@ description: 한국어 글에서 AI 문체의 '불쾌한 골짜기'를 걷어내
 
 ### 파일이 PPT나 PDF일 때
 
-- **기본 스킬이 있으면 먼저 쓴다.** PPTX는 Anthropic `pptx` 스킬의 `slide_text.py`가 표와 차트 데이터까지 뽑고, 고친 뒤에는 그 스킬의 `validate.py --original <원본>`으로 PowerPoint가 거부할 부분이 없는지 확인한다. 렌더링 도구(LibreOffice, Poppler)가 있으면 고친 장을 렌더링해 글이 길어져 넘친 곳을 본다. PDF는 `pdf-viewer` 플러그인으로 고친 문장 위치를 페이지 위에 주석으로 보여 줄 수 있다. 각 스킬의 SKILL.md를 읽고 그 지시를 따른다.
-- **PPT(.pptx):** `scripts/office_text.py`로 문단을 뽑고, 고친 문단만 JSON으로 만들어 새 파일에 다시 넣는다. 서식, 이미지, 손대지 않은 슬라이드는 그대로 남는다. 표준 라이브러리만 쓰므로 설치가 필요 없다.
-  ```bash
-  python3 <스킬>/scripts/office_text.py extract deck.pptx --json deck.paras.json --md deck.txt   # --notes로 발표자 노트 포함
-  # deck.txt를 2단계처럼 세고, 고칠 문단만 {"slide3:p2": "새 문장"} 형식으로 edits.json에 쓴다
-  python3 <스킬>/scripts/office_text.py apply deck.pptx edits.json deck.unslop.pptx
-  python3 <스킬>/scripts/office_text.py extract deck.unslop.pptx   # 바뀐 결과 확인
-  ```
-  한 문단 안에 굵게, 기울임처럼 서식이 섞여 있으면 고친 문단은 첫 조각의 서식으로 합쳐진다. 그런 문단이 있었으면 변경 요약에 적는다. 문단을 빈 문자열로 주면 내용이 지워지고 빈 줄이 남는다. 슬라이드를 늘리거나 줄이거나 문단을 새로 만드는 일은 하지 않는다. 그런 수정이 필요하면 슬라이드별 고친 글을 주고 사용자가 옮기게 한다. `.ppt`(구형)는 PowerPoint에서 `.pptx`로 저장해 달라고 한다.
-- **PDF:** Read 도구로 읽는다(10쪽이 넘으면 `pages`로 나눠 읽는다). PDF는 고쳐 쓴 파일을 만들지 않는다. 페이지별로 "원문 → 고친 글"을 돌려주고, 원본 파일(PPT, Word, 한글)이 있으면 그 파일을 주면 직접 고칠 수 있다고 알린다. 스캔본이라 텍스트가 안 읽히면 그렇다고 말한다.
-- 발표 자료와 PDF 보고서는 개조식과 명사 종결이 정상 형식이다. `references/genres.md`의 "발표 자료(PPT)·PDF 보고서" 절을 꼭 읽는다.
+PPT나 PDF는 먼저 [추출 및 편집 절차](references/office.md)를 읽고 진행한다.
 
 ### 2. 센다
 

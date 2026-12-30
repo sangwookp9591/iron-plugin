@@ -1,32 +1,70 @@
-# iron-plugin
+# Iron
 
-Codex에서 필요한 스킬만 골라 설치할 수 있습니다.
+**플러그인 한 개로 게임 개발, 모델 선택, 한국어 문체 교정 스킬 세 개를 설치합니다.** 사용하는 앱에 해당하는 방법 하나만 선택하세요. 저장소와 마켓플레이스 이름은 `iron-plugin`, 설치할 플러그인 이름은 `iron`입니다.
 
-| 스킬 | 용도 |
+| 스킬 | 활용 예시 |
 | --- | --- |
-| [game-studio](game-studio/README.md) | Godot 게임 제작과 플레이 테스트 |
-| [model-routing](model-routing/SKILL.md) | 구독 한도와 작업 난이도에 맞춰 단계별 모델과 effort 선택 |
-| [korean-unslop](korean-unslop/SKILL.md) | 한국어 글에서 번역투, 상투적인 표현과 반복을 찾아 다듬기 |
+| [game-studio](skills/game-studio/README.md) | Godot 설원 레이싱 예제를 실행하고 난이도를 조절합니다. |
+| [model-routing](skills/model-routing/SKILL.md) | 현재 사용할 수 있는 모델 중 조사, 구현, 검증에 적합한 모델을 고릅니다. |
+| [korean-unslop](skills/korean-unslop/SKILL.md) | 공지, 보고서, 발표 자료의 번역투와 상투적인 표현을 줄입니다. |
 
-## 설치
+## Codex CLI
 
-Codex에서 아래 문장을 보내세요. 필요한 폴더만 지정해도 됩니다.
+터미널에 아래 한 줄을 붙여 넣으세요. 이미 마켓플레이스를 등록했다면 두 번째 명령만 실행하세요.
 
-> https://github.com/sangwookp9591/iron-plugin 에서 game-studio, model-routing, korean-unslop 폴더를 개인 스킬로 설치해 줘. 같은 이름이 이미 있으면 차이를 먼저 알려줘.
+```sh
+codex plugin marketplace add sangwookp9591/iron-plugin && codex plugin add iron@iron-plugin
+```
 
-프로젝트 전용으로 쓰려면 원하는 폴더 전체를 프로젝트의 `.agents/skills/` 아래에 복사하세요.
+`codex plugin list`에서 Iron을 확인하고 새 대화에서 `$game-studio`를 입력하세요. CLI가 plugin 명령을 인식하지 않으면 해당 기능을 지원하는 버전으로 업데이트하세요.
 
-## 사용 예시
+## Claude Code
 
-- `$model-routing` 이번 작업을 조사, 구현, 검증으로 나누고 현재 쓸 수 있는 모델과 선택 이유를 알려줘.
-- `$korean-unslop` 다음 공지에서 AI가 쓴 듯한 표현을 줄여줘. 날짜와 담당자, 확정 여부는 그대로 유지해 줘.
+터미널에서 한 번에 설치합니다.
 
-한국어 문체 교정에는 [문체 표지 집계](korean-unslop/scripts/count_tells.py)와 [PPTX 문단 추출 및 편집](korean-unslop/scripts/office_text.py) 스크립트가 포함됩니다. Python 3 표준 라이브러리로 실행할 수 있습니다.
+```sh
+claude plugin marketplace add sangwookp9591/iron-plugin && claude plugin install iron@iron-plugin
+```
 
-두 스킬의 출처는 [aing-plugins의 스킬 폴더](https://github.com/sangwookp9591/aing-plugins/tree/4210909080f375035a409e162ace50e8abeb40f9/plugins/aing/skills)입니다. 각 폴더에 MIT 라이선스를 포함했습니다. 별도 진행 패널은 포함하지 않습니다.
+Claude Code 대화창에서는 아래 두 줄을 차례로 실행해도 됩니다.
 
-## [Game Studio · Godot 게임 개발 스킬](game-studio/README.md)
+```text
+/plugin marketplace add sangwookp9591/iron-plugin
+/plugin install iron@iron-plugin
+```
 
-한 문장으로 시작해 첫 플레이, 개선, 검증까지 진행하는 한국어 Codex 스킬입니다. [설원 레이싱 예제](game-studio/assets/frost)와 [품질 점검표](game-studio/references/check.md)를 포함합니다.
+설치 후 `/reload-plugins`를 실행하고 `/iron:korean-unslop`, `/iron:model-routing`, `/iron:game-studio`를 확인하세요.
 
-> $game-studio 게임 개발은 처음이야. 설원에서 깃발 사이를 달리는 게임을 실행하고 조작법을 알려줘. 첫판이 너무 어려우면 근거를 보고 한 가지씩 개선해 줘.
+## Claude Desktop
+
+1. **Customize → Plugins → Add → Add marketplace**를 엽니다.
+2. **Add from a repository**에서 `sangwookp9591/iron-plugin`을 입력합니다.
+3. 추가한 마켓플레이스에서 **iron**을 선택해 한 번 설치합니다. 조직 계정에서는 외부 마켓플레이스 허용 여부를 확인하세요.
+
+이 패키지는 Claude의 스킬 플러그인입니다. 별도 로컬 MCP 서버나 데스크톱 확장 파일을 설치할 필요가 없습니다.
+
+## Google Antigravity CLI (agy)
+
+```sh
+agy plugin install https://github.com/sangwookp9591/iron-plugin
+```
+
+`agy plugin list`에서 설치 상태를 확인한 뒤 새 대화를 여세요.
+
+## 첫 사용
+
+> korean-unslop을 사용해 “금번 회의를 통해 프로젝트 추진 방향에 대한 논의를 진행했습니다”를 짧은 팀 공지로 다듬어 줘.
+
+> model-routing으로 이번 작업을 조사, 구현, 검증으로 나누고 이 환경에서 선택 가능한 모델을 추천해 줘.
+
+> game-studio로 설원 레이싱 예제를 새 작업 폴더에 복사해서 실행해 줘. 직진만 했을 때와 제대로 조향했을 때 점수를 비교해 줘.
+
+게임 실행은 Godot 4.x가 설치된 환경에서 가능합니다. 문체 분석과 PPTX 편집 스크립트에는 Python 3.10 이상을 권장합니다. 모델 접근 권한, Blender, Cheetah, MCP 서버는 별도로 준비하세요. 기존에 같은 이름의 개인 스킬을 등록했다면 중복을 피하도록 필요한 버전만 활성화하세요.
+
+## 개별 설치 및 출처
+
+한 스킬만 쓰려면 `skills/` 아래 해당 폴더 전체를 프로젝트의 `.agents/skills/`로 복사하세요. 이전 버전에서 저장소 루트에 있던 세 폴더를 `skills/` 아래로 옮겼습니다.
+
+[model-routing과 korean-unslop 원본](https://github.com/sangwookp9591/aing-plugins/tree/4210909080f375035a409e162ace50e8abeb40f9/plugins/aing/skills)의 MIT 라이선스는 각 폴더에 보존했습니다.
+
+[Codex 패키징](https://developers.openai.com/plugins/build/plugins) · [Claude Code 설치](https://code.claude.com/docs/en/plugins/install) · [Claude Desktop 설치](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) · [Antigravity 설치](https://antigravity.google/docs/plugins/)
