@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Map"
+  short_description: "프로젝트 지도, 결정, 근거와 인계 문서를 만들고 점검합니다"
+  default_prompt: "$obsidian-map 현재 프로젝트의 문서와 보관함을 확인하고 다음 작업을 정리해 줘."
