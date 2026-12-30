@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Studio"
+  short_description: "첫 게임 기획부터 Godot 플레이 테스트와 품질 개선까지"
+  default_prompt: "$game-studio 처음 만드는 게임이야. 빠르게 한 판을 완성하고 테스트한 뒤 개선해 줘."
