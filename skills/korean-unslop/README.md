@@ -4,12 +4,12 @@
 
 ## 같은 내용, 두 가지 문체
 
-원문은 “여기서는 지난달에 반품된 물건만 모아 봅니다.”입니다.
+가상 예시인 구름섬 천문관의 안내문을 사용합니다. 원문은 “비가 오면 실내에서 별자리 영상을 보여 줍니다.”입니다.
 
 |사용 위치|교정 예시|
 |---|---|
-|보고서의 기능 목록|전월 반품 품목만 조회|
-|업무 설명이나 메일 본문|이 화면에서는 지난달에 반품된 품목만 확인할 수 있습니다.|
+|보고서의 기능 목록|우천 시 실내 별자리 영상 상영|
+|업무 설명이나 메일 본문|비가 오면 실내에서 별자리 영상을 상영합니다.|
 
 문체를 따로 정하지 않은 사내 발표 자료는 두 방식을 함께 씁니다. 제목과 목록을 개조식으로 정리하고, 배경과 판단 근거는 문장으로 설명합니다. 사용자 안내문과 사내 메신저는 상황에 맞는 말투를 유지합니다.
 
@@ -21,11 +21,11 @@
 
 ## 전후 비교
 
-이 폴더에서 Python 3.10 이상으로 실행합니다. 아래 파일명은 실제 원고 파일명으로 바꾸세요.
+이 폴더에서 Python 3.10 이상으로 실행합니다. [가상 원고](examples/stargazing-draft.md)와 [교정 예시](examples/stargazing-edited.md)를 내려받은 상태에서 그대로 실행할 수 있습니다.
 
 ```sh
-python3 scripts/business_check.py before.md after.md --mode slides
-python3 scripts/count_tells.py before.md --compare after.md
+python3 scripts/business_check.py examples/stargazing-draft.md examples/stargazing-edited.md --mode slides
+python3 scripts/count_tells.py examples/stargazing-draft.md --compare examples/stargazing-edited.md
 ```
 
 첫 명령은 안내 말투가 나타난 줄과 숫자·일부 상태 표현의 증감을 표시합니다. 두 번째는 글 전반의 반복 표현을 비교합니다. 두 도구 모두 원문을 덮어쓰지 않습니다. 숫자의 위치가 바뀌거나 담당자가 달라진 경우에는 건수 차이가 없을 수 있으므로 원문도 함께 확인하세요.

@@ -1,4 +1,4 @@
-# Iron · 1.2.0
+# Iron · 1.2.1
 
 **플러그인 한 개로 게임 개발, 모델 선택, 한국어 문체 교정 스킬 세 개를 설치합니다.** 사용하는 앱에 해당하는 방법 하나만 선택하세요. 저장소와 마켓플레이스 이름은 `iron-plugin`, 설치할 플러그인 이름은 `iron`입니다.
 
@@ -51,7 +51,9 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 
 `agy plugin list`에서 설치 상태를 확인한 뒤 새 대화를 여세요.
 
-## 1.2.0 업데이트
+## 1.2.1 업데이트
+
+문체 비교에는 가상 행사인 구름섬 천문관의 [원고](skills/korean-unslop/examples/stargazing-draft.md)와 [교정 예시](skills/korean-unslop/examples/stargazing-edited.md)를 사용합니다.
 
 한국어 교정에서 제목, 기능 목록, 지표 설명과 본문을 구분합니다. [원문 대조 도구](skills/korean-unslop/README.md)는 페이지별 숫자와 상태 변화, 한 항목에 여러 문장이 몰린 구간을 보여 줍니다. 기존 게임 개발과 모델 선택 기능은 그대로 유지됩니다.
 
@@ -59,9 +61,9 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 
 |입력 또는 요청|문구|
 |---|---|
-|원문|입고된 물건 중에서 검사 중인 것만 모아 봅니다.|
-|보고서체|검사 중인 입고 품목만 조회|
-|비즈니스 서술체|입고 목록에서 현재 검사 중인 품목만 확인할 수 있습니다.|
+|원문|비가 오면 실내에서 별자리 영상을 보여 줍니다.|
+|보고서체|우천 시 실내 별자리 영상 상영|
+|비즈니스 서술체|비가 오면 실내에서 별자리 영상을 상영합니다.|
 
 [문체별 사용법과 원문 대조 방법](skills/korean-unslop/README.md)을 참고하세요. 예제 문구는 가상 업무 상황을 바탕으로 작성했습니다.
 
@@ -84,7 +86,7 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 |Claude Desktop|Customize → Plugins에서 Iron 확인|
 |Antigravity|터미널에서 `agy plugin list` 실행|
 
-기존 버전을 사용 중이면 앱의 마켓플레이스와 플러그인을 업데이트한 뒤 새 대화를 시작하세요. 플러그인 버전은 1.2.0입니다.
+기존 버전을 사용 중이면 앱의 마켓플레이스와 플러그인을 업데이트한 뒤 새 대화를 시작하세요. 플러그인 버전은 1.2.1입니다.
 
 ## 개별 설치 및 출처
 
