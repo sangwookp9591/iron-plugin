@@ -6,7 +6,7 @@
 
 Codex에서 아래 문장을 보내세요.
 
-> https://github.com/sangwookp9591/share-yout-skills 의 game-studio 폴더를 개인 스킬로 설치해 줘. 같은 이름이 있으면 먼저 차이를 알려줘.
+> https://github.com/sangwookp9591/iron-plugin 의 game-studio 폴더를 개인 스킬로 설치해 줘. 같은 이름이 있으면 먼저 차이를 알려줘.
 
 프로젝트에만 적용하려면 저장소를 내려받아 game-studio 폴더 전체를 프로젝트의 .agents/skills/game-studio 위치에 복사하세요. 이미 설치된 경우 한 버전만 사용하세요.
 
