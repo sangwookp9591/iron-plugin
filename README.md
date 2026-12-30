@@ -1,4 +1,4 @@
-# Iron · 1.1.0
+# Iron · 1.2.0
 
 **플러그인 한 개로 게임 개발, 모델 선택, 한국어 문체 교정 스킬 세 개를 설치합니다.** 사용하는 앱에 해당하는 방법 하나만 선택하세요. 저장소와 마켓플레이스 이름은 `iron-plugin`, 설치할 플러그인 이름은 `iron`입니다.
 
@@ -51,6 +51,10 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 
 `agy plugin list`에서 설치 상태를 확인한 뒤 새 대화를 여세요.
 
+## 1.2.0 업데이트
+
+한국어 교정에서 제목, 기능 목록, 지표 설명과 본문을 구분합니다. [원문 대조 도구](skills/korean-unslop/README.md)는 페이지별 숫자와 상태 변화, 한 항목에 여러 문장이 몰린 구간을 보여 줍니다. 기존 게임 개발과 모델 선택 기능은 그대로 유지됩니다.
+
 ## 업무 문서 교정 예시
 
 |입력 또는 요청|문구|
@@ -80,7 +84,7 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 |Claude Desktop|Customize → Plugins에서 Iron 확인|
 |Antigravity|터미널에서 `agy plugin list` 실행|
 
-기존 버전을 사용 중이면 앱의 마켓플레이스와 플러그인을 업데이트한 뒤 새 대화를 시작하세요. 플러그인 버전은 1.1.0입니다.
+기존 버전을 사용 중이면 앱의 마켓플레이스와 플러그인을 업데이트한 뒤 새 대화를 시작하세요. 플러그인 버전은 1.2.0입니다.
 
 ## 개별 설치 및 출처
 

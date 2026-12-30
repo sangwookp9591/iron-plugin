@@ -24,10 +24,18 @@
 이 폴더에서 Python 3.10 이상으로 실행합니다. 아래 파일명은 실제 원고 파일명으로 바꾸세요.
 
 ```sh
-python3 scripts/business_check.py before.md after.md
+python3 scripts/business_check.py before.md after.md --mode slides
 python3 scripts/count_tells.py before.md --compare after.md
 ```
 
 첫 명령은 안내 말투가 나타난 줄과 숫자·일부 상태 표현의 증감을 표시합니다. 두 번째는 글 전반의 반복 표현을 비교합니다. 두 도구 모두 원문을 덮어쓰지 않습니다. 숫자의 위치가 바뀌거나 담당자가 달라진 경우에는 건수 차이가 없을 수 있으므로 원문도 함께 확인하세요.
 
 [장르별 지침](references/genres.md) · [PPTX·PDF 처리](references/office.md) · [라이선스](LICENSE)
+
+## 1.2.0에서 바뀐 점
+
+- 일반 문서와 슬라이드를 구분합니다. 메일이나 보고서 본문만 검사할 때는 `--mode prose`를 지정합니다.
+- `## 1페이지`, `## 2쪽`, `## Slide 3`처럼 번호를 붙인 마크다운 제목을 기준으로 수치와 상태를 페이지별로 비교합니다. 제목이 없으면 한 구간으로 처리합니다.
+- 발표 자료에서는 한 목록에 두 문장 이상이 들어간 줄, 80자를 넘긴 항목, 서술형 항목이 집중된 구간을 표시합니다. 화살표가 두 개 이상인 흐름도는 장문 목록에서 분리합니다. 이 기준은 검토 대상을 좁히기 위한 값입니다.
+- 실제 PPTX의 글상자 너비나 같은 페이지 안에서 바뀐 숫자의 귀속은 확인할 수 없습니다. 문장과 실제 화면을 함께 확인하세요.
+- [최종 검증 절차](references/staged-review.md)를 참고하세요. 회귀 검사는 `python3 scripts/test_business_check.py`로 실행합니다.

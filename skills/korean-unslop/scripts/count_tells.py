@@ -180,11 +180,10 @@ def per_k(n: int, chars: int) -> float:
 
 
 TIERS = [
-    # (이름, 글자 수 상한, 인원 제안)
-    ("소", 1500, "혼자(본 세션). 층위 순서대로 보고 자체 검증"),
-    ("중", 5000, "조사관 2명(화행+구조·내용 / 문장+낱말) + 검증관 1명"),
-    ("대", 15000, "조사관 4명(화행, 구조·내용, 문장, 낱말·분야) + 검증관 1명"),
-    ("특대", None, "흐름 지도 먼저 → 화행·구조 조사관 2명(전체) + 문장·낱말 조사관 구간별 n명 → 검증관"),
+    ("소", 1500, "문장과 원문을 대조"),
+    ("중", 5000, "제목·목록·본문을 나눠 검토한 뒤 원문 대조"),
+    ("대", 15000, "구간별 핵심 주장과 근거를 점검하고 공통 용어 확인"),
+    ("특대", None, "전체 목차와 필수 조건을 정리한 뒤 구간별 교정 및 교차 대조"),
 ]
 
 
@@ -198,8 +197,8 @@ def plan(rep: Report) -> dict:
     if density >= 6 and idx < len(TIERS) - 1 and rep.chars > 800:
         idx += 1
         reasons.append(f"화행·구조 표지 1000자당 {density:.1f}로 높아 한 단계 올림")
-    name, _cap, people = TIERS[idx]
-    return {"tier": name, "suggestion": people, "reasons": reasons}
+    name, _cap, suggestion = TIERS[idx]
+    return {"tier": name, "suggestion": suggestion, "reasons": reasons}
 
 
 def to_dict(rep: Report) -> dict:
