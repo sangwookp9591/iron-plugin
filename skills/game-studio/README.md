@@ -1,14 +1,12 @@
 # Game Studio
 
-게임을 처음 만드는 사람을 위한 Godot 개발 스킬입니다. Codex가 아이디어를 한 판의 규칙으로 정리하고, 직접 실행 가능한 부분을 구현한 다음, 같은 조건에서 수정 전후를 비교합니다.
+게임을 처음 만드는 사람을 위한 Godot 개발 스킬입니다. 에이전트가 아이디어를 한 판의 규칙으로 정리하고, 직접 실행 가능한 부분을 구현한 다음, 같은 조건에서 수정 전후를 비교합니다.
 
-## 1. Codex에 설치하기
+## 1. 설치와 준비
 
-Codex에서 아래 문장을 보내세요.
+[Iron 설치 안내](../../README.md)에서 앱에 맞는 방법을 선택하세요. Iron을 이미 설치했다면 별도 설치 없이 사용할 수 있습니다. Claude Code에서는 `/iron:game-studio`, Codex에서는 `$game-studio`로 시작하세요. 다른 앱에서는 요청에 game-studio를 명시하세요.
 
-> https://github.com/sangwookp9591/iron-plugin 의 skills/game-studio 폴더를 개인 스킬로 설치해 줘. 같은 이름이 있으면 먼저 차이를 알려줘.
-
-프로젝트에만 적용하려면 저장소를 내려받아 game-studio 폴더 전체를 프로젝트의 .agents/skills/game-studio 위치에 복사하세요. 이미 설치된 경우 한 버전만 사용하세요.
+예제 실행에는 Godot이 필요합니다. 로컬 파일을 실행할 수 없는 환경에서는 [예제 폴더](assets/frost)를 내려받아 Godot에서 직접 여세요.
 
 ## 2. 처음 한 판
 

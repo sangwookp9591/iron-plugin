@@ -1,12 +1,12 @@
-# Iron
+# Iron · 1.1.0
 
 **플러그인 한 개로 게임 개발, 모델 선택, 한국어 문체 교정 스킬 세 개를 설치합니다.** 사용하는 앱에 해당하는 방법 하나만 선택하세요. 저장소와 마켓플레이스 이름은 `iron-plugin`, 설치할 플러그인 이름은 `iron`입니다.
 
 | 스킬 | 활용 예시 |
 | --- | --- |
 | [game-studio](skills/game-studio/README.md) | Godot 설원 레이싱 예제를 실행하고 난이도를 조절합니다. |
-| [model-routing](skills/model-routing/SKILL.md) | 현재 사용할 수 있는 모델 중 조사, 구현, 검증에 적합한 모델을 고릅니다. |
-| [korean-unslop](skills/korean-unslop/SKILL.md) | 공지, 보고서, 발표 자료의 번역투와 상투적인 표현을 줄입니다. |
+| [model-routing](skills/model-routing/README.md) | 현재 사용할 수 있는 모델 중 조사, 구현, 검증에 적합한 모델을 고릅니다. |
+| [korean-unslop](skills/korean-unslop/README.md) | 보고서 제목과 목록은 개조식으로, 설명과 메일은 자연스러운 비즈니스 서술체로 다듬습니다. |
 
 ## Codex CLI
 
@@ -51,6 +51,16 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 
 `agy plugin list`에서 설치 상태를 확인한 뒤 새 대화를 여세요.
 
+## 업무 문서 교정 예시
+
+|입력 또는 요청|문구|
+|---|---|
+|원문|입고된 물건 중에서 검사 중인 것만 모아 봅니다.|
+|보고서체|검사 중인 입고 품목만 조회|
+|비즈니스 서술체|입고 목록에서 현재 검사 중인 품목만 확인할 수 있습니다.|
+
+[문체별 사용법과 원문 대조 방법](skills/korean-unslop/README.md)을 참고하세요. 예제 문구는 가상 업무 상황을 바탕으로 작성했습니다.
+
 ## 첫 사용
 
 > korean-unslop을 사용해 “금번 회의를 통해 프로젝트 추진 방향에 대한 논의를 진행했습니다”를 짧은 팀 공지로 다듬어 줘.
@@ -60,6 +70,17 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 > game-studio로 설원 레이싱 예제를 새 작업 폴더에 복사해서 실행해 줘. 직진만 했을 때와 제대로 조향했을 때 점수를 비교해 줘.
 
 게임 실행은 Godot 4.x가 설치된 환경에서 가능합니다. 문체 분석과 PPTX 편집 스크립트에는 Python 3.10 이상을 권장합니다. 모델 접근 권한, Blender, Cheetah, MCP 서버는 별도로 준비하세요. 기존에 같은 이름의 개인 스킬을 등록했다면 중복을 피하도록 필요한 버전만 활성화하세요.
+
+## 설치 확인
+
+|환경|확인 방법|
+|---|---|
+|Codex|터미널에서 `codex plugin list` 실행|
+|Claude Code|대화창에서 `/plugin`을 열고 설치 목록 확인|
+|Claude Desktop|Customize → Plugins에서 Iron 확인|
+|Antigravity|터미널에서 `agy plugin list` 실행|
+
+기존 버전을 사용 중이면 앱의 마켓플레이스와 플러그인을 업데이트한 뒤 새 대화를 시작하세요. 플러그인 버전은 1.1.0입니다.
 
 ## 개별 설치 및 출처
 
