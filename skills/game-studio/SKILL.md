@@ -11,6 +11,7 @@ description: Godot 게임 제작 하네스, Obsidian 기획과 지식 관리, Bl
    - 엔진·물리·AI·네트워크는 [구현](references/runtime.md)
    - 화풍·도트·HD-2D·쿼터뷰·렌더러 선택은 [화면 방식](references/look.md)
    - 새 인물의 비율·몸·뼈대·옷 순서는 [캐릭터](references/character.md)
+   - 걷기·공격·사격·재장전 동작과 그 검사는 [동작](references/animation.md)
    - 모델링·리깅·효과·사운드는 [표현](references/art.md)
    - 기능·성능·멀티플레이·회고는 [검증](references/check.md)
 3. 요청의 성공 조건과 현재 기준값을 먼저 정한다. 동일한 입력으로 수정 전후를 비교한다. 한 번에 하나의 가설을 검증하고 공유 설정·임포트·빌드는 순차 실행한다.
