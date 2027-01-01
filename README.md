@@ -113,6 +113,6 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 
 한 스킬만 쓰려면 `skills/` 아래 해당 폴더 전체를 프로젝트의 `.agents/skills/`로 복사하세요. 이전 버전에서 저장소 루트에 있던 세 폴더를 `skills/` 아래로 옮겼습니다.
 
-[model-routing과 korean-unslop 원본](https://github.com/sangwookp9591/aing-plugins/tree/4210909080f375035a409e162ace50e8abeb40f9/plugins/aing/skills)의 MIT 라이선스는 각 폴더에 보존했습니다.
+[model-routing과 korean-unslop 원본](https://github.com/sangwookp9591/aing-plugins/tree/4210909080f375035a409e162ace50e8abeb40f9/plugins/aing/skills)의 MIT 라이선스는 각 폴더에 보존했습니다. 저장소 전체에는 [MIT 라이선스](LICENSE)를 적용합니다.
 
 [Codex 패키징](https://developers.openai.com/plugins/build/plugins) · [Claude Code 설치](https://code.claude.com/docs/en/plugins/install) · [Claude Desktop 설치](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) · [Antigravity 설치](https://antigravity.google/docs/plugins/)
