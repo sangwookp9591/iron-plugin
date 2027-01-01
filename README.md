@@ -1,4 +1,4 @@
-# Iron · 1.4.0
+# Iron · 1.5.0
 
 **플러그인 한 개로 작업 지시 코칭, 게임 개발, 모델 선택, 한국어 문체 교정, Obsidian 기록 관리 스킬 다섯 개를 설치합니다.** 사용하는 앱에 해당하는 방법 하나만 선택하세요. 저장소와 마켓플레이스 이름은 `iron-plugin`, 설치할 플러그인 이름은 `iron`입니다.
 
@@ -53,6 +53,12 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 
 `agy plugin list`에서 설치 상태를 확인한 뒤 새 대화를 여세요.
 
+## 1.5.0 변경 사항
+
+- Game Studio에 [화면 방식 선택 안내](skills/game-studio/references/look.md)를 추가했습니다. 2D 레이어, 쿼터뷰, 스프라이트 스택, HD-2D, 사실적 3D를 비교하고 도트 크기를 통일하는 방법을 설명합니다.
+- `check_render.py`는 켜 두었지만 현재 Godot 렌더러가 지원하지 않는 효과를 찾습니다. 텍스트 형식의 장면, 리소스, 스크립트만 검사합니다.
+- 몸을 먼저 만드는 리깅 순서, 기획 문서로 다시 만들기, 테스트가 오류를 잡는지 확인하는 절차를 보강했습니다. [AI 생성 도구](skills/game-studio/references/integrations.md)에는 한국에서의 사용 제한을 포함한 라이선스 조건을 정리했습니다.
+
 ## 1.4.0 변경 사항
 
 - Claude Code를 만든 보리스 체르니의 공개 자료를 바탕으로 [boris-mode](skills/boris-mode/SKILL.md)를 추가했습니다. 요청을 “보리스라면 이렇게 말했을 거예요”로 고쳐 이유와 함께 보여 주고, 빠진 목표와 확인 방법을 물어 채운 뒤 실행합니다. `/iron:boris-mode grill`은 실행 전에 끝까지 캐묻습니다. 처음에는 `/iron:boris-mode init`으로 프로젝트에 `verify` 스킬과 위험한 명령의 차단 규칙을 갖추는 [기초 세팅](skills/boris-mode/references/init.md)을 진행하세요. 본인이나 Anthropic이 만든 스킬은 아니며 [출처와 해석](skills/boris-mode/references/sources.md)을 구분해 적었습니다.
@@ -101,7 +107,7 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 |Claude Desktop|Customize → Plugins에서 Iron 확인|
 |Antigravity|터미널에서 `agy plugin list` 실행|
 
-기존 버전을 사용 중이면 앱의 마켓플레이스와 플러그인을 업데이트한 뒤 새 대화를 시작하세요. 플러그인 버전은 1.4.0입니다.
+기존 버전을 사용 중이면 앱의 마켓플레이스와 플러그인을 업데이트한 뒤 새 대화를 시작하세요. 플러그인 버전은 1.5.0입니다.
 
 ## 개별 설치 및 출처
 
