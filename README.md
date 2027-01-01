@@ -1,4 +1,4 @@
-# Iron · 1.6.0
+# Iron · 1.7.0
 
 **플러그인 한 개로 작업 지시 코칭, 게임 개발, 모델 선택, 한국어 문체 교정, Obsidian 기록 관리 스킬 다섯 개를 설치합니다.** 사용하는 앱에 해당하는 방법 하나만 선택하세요. 저장소와 마켓플레이스 이름은 `iron-plugin`, 설치할 플러그인 이름은 `iron`입니다.
 
@@ -7,7 +7,7 @@
 | [boris-mode](skills/boris-mode/SKILL.md) | 대충 던진 요청을 보리스 체르니식 명령으로 고치고, 부족한 곳을 캐물은 뒤 실행합니다. |
 | [obsidian-map](skills/obsidian-map/SKILL.md) | 프로젝트 지도와 인계를 만들고 로컬 MCP로 노트와 링크를 점검합니다. |
 | [game-studio](skills/game-studio/README.md) | Godot 설원 레이싱 예제를 실행하고 난이도를 조절합니다. |
-| [model-routing](skills/model-routing/README.md) | 현재 사용할 수 있는 모델 중 조사, 구현, 검증에 적합한 모델을 고릅니다. |
+| [model-routing](skills/model-routing/README.md) | 구독의 남은 사용량과 작업 수준에 맞는 모델을 고르고 이유를 기록합니다. Claude Code에서는 `/routing`으로 확인합니다. |
 | [korean-unslop](skills/korean-unslop/README.md) | 보고서 제목과 목록은 개조식으로, 설명과 메일은 자연스러운 비즈니스 서술체로 다듬습니다. |
 
 ## Codex CLI
@@ -43,7 +43,7 @@ Claude Code 대화창에서는 아래 두 줄을 차례로 실행해도 됩니�
 2. **Add from a repository**에서 `sangwookp9591/iron-plugin`을 입력합니다.
 3. 추가한 마켓플레이스에서 **iron**을 선택해 한 번 설치합니다. 조직 계정에서는 외부 마켓플레이스 허용 여부를 확인하세요.
 
-이 패키지는 Claude의 스킬 플러그인입니다. 별도 로컬 MCP 서버나 데스크톱 확장 파일을 설치할 필요가 없습니다.
+이 패키지는 Claude의 스킬 플러그인이며, Claude Code에서만 쓰는 모델 라우팅 패널이 들어 있습니다. 별도 로컬 MCP 서버나 데스크톱 확장 파일을 설치할 필요가 없습니다.
 
 ## Google Antigravity CLI (agy)
 
@@ -52,6 +52,12 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 ```
 
 `agy plugin list`에서 설치 상태를 확인한 뒤 새 대화를 여세요.
+
+## 1.7.0 변경 사항
+
+- [model-routing](skills/model-routing/README.md)을 새 모델(Opus 5.6, Sonnet 5.6, GPT-6.3 Astra, Gemini 4) 기준으로 바꾸고, 구독의 남은 사용량과 갱신일에 맞춰 모델과 실행 위치를 정하게 했습니다.
+- 처음 사용할 때 사용할 구독과 허용 범위를 [설정](skills/model-routing/references/setup.md)합니다.
+- 배치 이유와 결과를 [로그](skills/model-routing/references/logging.md)로 남깁니다. Claude Code에서는 `/routing` 패널에서 사용량과 기록을 볼 수 있습니다.
 
 ## 1.6.0 변경 사항
 
@@ -112,7 +118,7 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 |Claude Desktop|Customize → Plugins에서 Iron 확인|
 |Antigravity|터미널에서 `agy plugin list` 실행|
 
-기존 버전을 사용 중이면 앱의 마켓플레이스와 플러그인을 업데이트한 뒤 새 대화를 시작하세요. 플러그인 버전은 1.6.0입니다.
+기존 버전을 사용 중이면 앱의 마켓플레이스와 플러그인을 업데이트한 뒤 새 대화를 시작하세요. 플러그인 버전은 1.7.0입니다.
 
 ## 개별 설치 및 출처
 
