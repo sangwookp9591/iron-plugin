@@ -1,4 +1,4 @@
-# Iron · 1.5.0
+# Iron · 1.6.0
 
 **플러그인 한 개로 작업 지시 코칭, 게임 개발, 모델 선택, 한국어 문체 교정, Obsidian 기록 관리 스킬 다섯 개를 설치합니다.** 사용하는 앱에 해당하는 방법 하나만 선택하세요. 저장소와 마켓플레이스 이름은 `iron-plugin`, 설치할 플러그인 이름은 `iron`입니다.
 
@@ -52,6 +52,11 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 ```
 
 `agy plugin list`에서 설치 상태를 확인한 뒤 새 대화를 여세요.
+
+## 1.6.0 변경 사항
+
+- Game Studio에 [캐릭터를 몸부터 만드는 순서](skills/game-studio/references/character.md)를 추가했습니다. 비율, 맨몸, 뼈대, 스키닝, 동작, 옷을 단계별로 승인받으며 진행합니다.
+- [3D 인물 동작 지침](skills/game-studio/references/animation.md)을 추가했습니다. 걷기, 공격, 사격, 재장전을 만드는 순서와 손목 꼬임, 팔꿈치 튐, 무기 관통을 막는 방법, 검사 항목을 담았습니다.
 
 ## 1.5.0 변경 사항
 
@@ -107,7 +112,7 @@ agy plugin install https://github.com/sangwookp9591/iron-plugin
 |Claude Desktop|Customize → Plugins에서 Iron 확인|
 |Antigravity|터미널에서 `agy plugin list` 실행|
 
-기존 버전을 사용 중이면 앱의 마켓플레이스와 플러그인을 업데이트한 뒤 새 대화를 시작하세요. 플러그인 버전은 1.5.0입니다.
+기존 버전을 사용 중이면 앱의 마켓플레이스와 플러그인을 업데이트한 뒤 새 대화를 시작하세요. 플러그인 버전은 1.6.0입니다.
 
 ## 개별 설치 및 출처
 

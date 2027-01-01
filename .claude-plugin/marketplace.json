@@ -8,7 +8,7 @@
       "name": "iron",
       "source": "./",
       "description": "작업 지시 코칭, Godot 게임 제작, 모델 선택, 한국어 문체 교정, Obsidian 기록 관리를 한 번에 설치합니다.",
-      "version": "1.5.0"
+      "version": "1.6.0"
     }
   ],
   "metadata": {

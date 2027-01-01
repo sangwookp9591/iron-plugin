@@ -30,6 +30,6 @@ godot --headless --path assets/frost --quit-after 120 -- --test
 
 > $game-studio 마우스 하나로 조작하는 2D 해저 탐험 게임을 만들어줘. 산소를 관리하며 보석 하나를 가져오는 1분짜리 코스부터 만들고 성공, 실패, 재시작을 확인해줘.
 
-[스킬 본문](SKILL.md) · [처음 시작하기](references/first-game.md) · [기획](references/plan.md) · [게임 규칙](references/runtime.md) · [화면 방식](references/look.md) · [캐릭터 만들기](references/character.md) · [그래픽과 연출](references/art.md) · [검증](references/check.md) · [선택 도구](references/integrations.md)
+[스킬 본문](SKILL.md) · [처음 시작하기](references/first-game.md) · [기획](references/plan.md) · [게임 규칙](references/runtime.md) · [화면 방식](references/look.md) · [캐릭터 만들기](references/character.md) · [동작 만들기](references/animation.md) · [그래픽과 연출](references/art.md) · [검증](references/check.md) · [선택 도구](references/integrations.md)
 
 30개 역할을 필요에 따라 선택하는 단일 스킬입니다. 예제는 Godot만 필요합니다. Python 3.10 이상은 프로젝트 탐색용이며 Blender, Obsidian, Cheetah는 선택 사항입니다. 온라인 게임과 외부 MCP 서버는 이 예제에 포함되지 않습니다.
